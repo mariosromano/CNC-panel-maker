@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.vercel
+.env
+corian_output/
+*.png
+!README.md
+.DS_Store
+node_modules/
